@@ -1,0 +1,2 @@
+# SG_Bean
+HIIMSG_BEAN
